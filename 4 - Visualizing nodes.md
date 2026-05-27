@@ -38,9 +38,9 @@ After the new window opens, open another terminal and run:
     containerlab graph -t lab-ebpf.clab.yml
 
 ---
-Depois vá a extensões e procure e baixe "simple browser multi"
+Depois vá a extensões e procure e baixe "simple browser multi";
 
-Next, go to extensions and search and download "simple browser multi"
+Next, go to extensions and search and download "simple browser multi";
 
 ---
 Depois de baixado, volte aos arquivos e presione:
